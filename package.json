@@ -44,7 +44,7 @@
   "dependencies": {
     "flexlayer": "github:ruochi/flexlayer#96388ecd67cd283bc471cbaa70cf6416a076af49",
     "tsx": "^4.19.2",
-    "visualtone": "github:ruochi/visualtone#cd635b83439a1fa096db5e1c5a5e6336a6a60f63"
+    "visualtone": "github:ruochi/visualtone#7de2d9119683e653a8a67b276ae6fdeeeb0e60d6"
   },
   "peerDependencies": {
     "react": "^19.3.0",
