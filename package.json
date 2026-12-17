@@ -34,6 +34,7 @@
   ],
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
+    "prepare": "npm run build",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "mfl": "tsx src/cli.ts",
@@ -44,7 +45,7 @@
   "dependencies": {
     "flexlayer": "github:ruochi/flexlayer#96388ecd67cd283bc471cbaa70cf6416a076af49",
     "tsx": "^4.19.2",
-    "visualtone": "github:ruochi/visualtone#7de2d9119683e653a8a67b276ae6fdeeeb0e60d6"
+    "visualtone": "github:ruochi/visualtone#f48f47c3226868f001c603cabcba7f5a6c84cb02"
   },
   "peerDependencies": {
     "react": "^19.3.0",
