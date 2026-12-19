@@ -27,6 +27,8 @@ export default defineComposition({
 
 做 15 秒品牌片、产品短片时，改读 **[skills/brand-film/SKILL.md](skills/brand-film/SKILL.md)**。先写分镜和文案出处，再用计划和画面两道闸门卡住半成品，配乐最后写。参考片在 [examples/brand](examples/brand/index.ts)。
 
+想不出动效怎么组合时，读 **[examples/grammar/GRAMMAR.md](examples/grammar/GRAMMAR.md)**。它把手感、节奏、镜头、入场、编排、强调、转场、收尾拆成几条轴，配一个按种子随机组合的生成器。样片只用方块和圆点，配声音和镜头，学的是组合规则，不是照着抄。
+
 其余文档：
 
 - [docs/RECIPES.md](docs/RECIPES.md)：动效配方，包括入场、冲击、文字、镜头、计数器、粒子、3D、质感；
@@ -91,6 +93,7 @@ npm run voice -- examples/narrated/index.ts              # 合成或读取旁白
 | [examples/orbit](examples/orbit/index.ts) | 8 秒，三维镜头 `shot3d()`：`camera` 绕着卡片、地板和球转，带景深，`draw` 里的点环和镜头外的标注跟着同一台相机 |
 | [examples/synth](examples/synth/index.ts) | 程序化合成器套件，showreel 的配乐用的就是它 |
 | [examples/brand](examples/brand/index.ts) | 15 秒品牌片「校线」：五段、产品界面、红线在正拍上卡上。配分镜、文案出处和素材清单，用来对照 [品牌片流程](skills/brand-film/SKILL.md) |
+| [examples/grammar](examples/grammar/GRAMMAR.md) | 动效语法生成器：同一个种子总是抽出同一支 8–15 秒的方块/圆点短片。手感、镜头、入场、转场、声音都从轴上组合，右侧 HUD 标出当前用了哪些选项。`tiles.ts` 把一条轴的不同取值并排放 |
 
 ## 目录
 
